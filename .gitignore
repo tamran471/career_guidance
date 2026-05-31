@@ -1,0 +1,11 @@
+# Local/private files
+config.php
+adzuna_config.php
+php_errors.log
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
